@@ -1,0 +1,21 @@
+body{
+    font-family: Arial;
+    background-color:aqua
+    margin:0;
+    text-aling: center;
+}
+
+.card{
+    background-color: brown;
+    width: 250px;
+    margin: 20px auto;
+    padding: 20px
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.card img{
+    width: 100px;
+    border-radius: 50%;
+
+}
